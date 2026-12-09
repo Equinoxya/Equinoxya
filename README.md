@@ -6,7 +6,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=10B981&center=true&vCenter=true&width=800&height=50&lines=Int%C3%A9gration+IA+%26+Machine+Learning;Full-Stack+%E2%80%A2+Vue.js+%2F+Python+%2F+Flask+%2F+Django;Toujours+en+train+d'apprendre+quelque+chose+de+nouveau)](https://git.io/typing-svg)
 
-<a href="https://opheliebellissens.netlify.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=netlify&logoColor=white" /></a>
+<a href="https://equipouet.com"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=netlify&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/ophelie-bellissens-dev"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-059669?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 </div>
